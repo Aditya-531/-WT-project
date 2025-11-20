@@ -1,0 +1,150 @@
+<!-- MULTI-PAGE TAILWIND WEBSITE PROJECT (INDEX + LOGIN + SIGNUP) -->
+
+<!-- ========================= index.html ========================= -->
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Professional Tailwind Website</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+  <script>
+    tailwind.config = {
+      darkMode: 'class'
+    }
+  </script>
+  <script>
+    function toggleDark() { document.documentElement.classList.toggle('dark'); }
+    function toggleMenu() { document.getElementById('mobileMenu').classList.toggle('hidden'); }
+  </script>
+</head>
+<body class="bg-gray-100 dark:bg-gray-900 dark:text-white text-gray-800">
+
+  <!-- Header -->
+  <header class="bg-blue-900 dark:bg-blue-800 text-white py-6 text-center shadow-lg">
+    <h1 class="text-4xl font-bold">Professional Tailwind Website</h1>
+    <p class="text-lg mt-2">Modern Multi-page Web Project</p>
+  </header>
+
+  <!-- Navbar -->
+  <nav class="bg-blue-700 dark:bg-blue-600 text-white py-4 shadow-md">
+    <div class="max-w-6xl mx-auto flex justify-between items-center px-4">
+      <div class="text-2xl font-bold">WebProject</div>
+      <div class="hidden md:flex space-x-6 font-semibold">
+        <a href="index.html" class="hover:text-yellow-300">Home</a>
+        <a href="#services" class="hover:text-yellow-300">Services</a>
+        <a href="#portfolio" class="hover:text-yellow-300">Portfolio</a>
+        <a href="#about" class="hover:text-yellow-300">About</a>
+        <a href="#contact" class="hover:text-yellow-300">Contact</a>
+        <a href="login.html" class="hover:text-yellow-300">Login</a>
+      </div>
+      <div class="flex items-center gap-4">
+        <button onclick="toggleDark()" class="text-xl">🌙</button>
+        <button class="md:hidden text-white text-2xl" onclick="toggleMenu()">☰</button>
+      </div>
+    </div>
+
+    <div id="mobileMenu" class="hidden md:hidden bg-blue-600 dark:bg-blue-700 flex flex-col text-center py-2">
+      <a href="index.html" class="py-2 hover:bg-blue-500">Home</a>
+      <a href="#services" class="py-2 hover:bg-blue-500">Services</a>
+      <a href="#portfolio" class="py-2 hover:bg-blue-500">Portfolio</a>
+      <a href="#about" class="py-2 hover:bg-blue-500">About</a>
+      <a href="#contact" class="py-2 hover:bg-blue-500">Contact</a>
+      <a href="login.html" class="py-2 hover:bg-blue-500">Login</a>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="h-[450px] bg-cover bg-center flex items-center justify-center text-white text-5xl font-bold shadow-inner" style="background-image: url('https://via.placeholder.com/1600x600');" data-aos="fade-up">
+    Welcome to Our Website
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="max-w-6xl mx-auto bg-white dark:bg-gray-800 mt-12 p-10 rounded-xl shadow" data-aos="fade-up">
+    <h2 class="text-3xl font-bold text-blue-900 dark:text-yellow-300 mb-6">Our Services</h2>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+      <div class="p-6 border rounded-lg shadow hover:shadow-xl transition">Web Development</div>
+      <div class="p-6 border rounded-lg shadow hover:shadow-xl transition">UI/UX Design</div>
+      <div class="p-6 border rounded-lg shadow hover:shadow-xl transition">Digital Marketing</div>
+    </div>
+  </section>
+
+  <!-- Portfolio -->
+  <section id="portfolio" class="max-w-6xl mx-auto bg-white dark:bg-gray-800 mt-12 p-10 rounded-xl shadow" data-aos="zoom-in">
+    <h2 class="text-3xl font-bold text-blue-900 dark:text-yellow-300 mb-6">Portfolio</h2>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <img src="https://via.placeholder.com/400" class="rounded shadow hover:scale-105 transition" />
+      <img src="https://via.placeholder.com/400" class="rounded shadow hover:scale-105 transition" />
+      <img src="https://via.placeholder.com/400" class="rounded shadow hover:scale-105 transition" />
+    </div>
+  </section>
+
+  <!-- Contact Form -->
+  <section id="contact" class="max-w-6xl mx-auto bg-white dark:bg-gray-800 mt-12 p-10 rounded-xl shadow" data-aos="fade-up">
+    <h2 class="text-3xl font-bold text-blue-900 dark:text-yellow-300 mb-4">Contact Us</h2>
+    <form>
+      <input class="w-full p-3 border rounded mb-3 dark:bg-gray-700" placeholder="Name" />
+      <input class="w-full p-3 border rounded mb-3 dark:bg-gray-700" placeholder="Email" />
+      <textarea class="w-full p-3 border rounded mb-3 dark:bg-gray-700" placeholder="Message"></textarea>
+      <button class="bg-blue-700 text-white py-3 px-4 rounded">Send</button>
+    </form>
+  </section>
+
+  <footer class="bg-blue-900 dark:bg-blue-800 text-white text-center py-4 mt-12">© 2025 WebProject</footer>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script><script>AOS.init();</script>
+</body>
+</html>
+
+
+<!-- ========================= login.html ========================= -->
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    function toggleDark(){document.documentElement.classList.toggle('dark');}
+  </script>
+</head>
+<body class="bg-gray-100 dark:bg-gray-900 flex items-center justify-center h-screen">
+  <div class="bg-white dark:bg-gray-800 p-10 rounded-xl shadow w-96" data-aos="fade-up">
+    <h2 class="text-3xl font-bold text-center mb-6">Login</h2>
+    <form>
+      <input class="w-full p-3 border rounded mb-3 dark:bg-gray-700" placeholder="Email" />
+      <input class="w-full p-3 border rounded mb-3 dark:bg-gray-700" type="password" placeholder="Password" />
+      <button class="w-full bg-blue-700 text-white py-3 rounded">Login</button>
+      <p class="mt-4 text-center">Don't have an account? <a href="signup.html" class="text-blue-600">Sign Up</a></p>
+    </form>
+  </div>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script><script>AOS.init();</script>
+</body>
+</html>
+
+
+<!-- ========================= signup.html ========================= -->
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign Up</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 dark:bg-gray-900 flex items-center justify-center h-screen">
+  <div class="bg-white dark:bg-gray-800 p-10 rounded-xl shadow w-96" data-aos="fade-up">
+    <h2 class="text-3xl font-bold text-center mb-6">Create Account</h2>
+    <form>
+      <input class="w-full p-3 border rounded mb-3 dark:bg-gray-700" placeholder="Name" />
+      <input class="w-full p-3 border rounded mb-3 dark:bg-gray-700" placeholder="Email" />
+      <input class="w-full p-3 border rounded mb-3 dark:bg-gray-700" type="password" placeholder="Password" />
+      <button class="w-full bg-blue-700 text-white py-3 rounded">Sign Up</button>
+      <p class="mt-4 text-center">Already have an account? <a href="login.html" class="text-blue-600">Login</a></p>
+    </form>
+  </div>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script><script>AOS.init();</script>
+</body>
+</html>
